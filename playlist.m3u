@@ -1,7 +1,61 @@
 #EXTM3U
 
-#EXTINF:-1, KATV1 Stream 1
-https://stream1.katv1.platform24.tv/mbrjwt/d52a30b628cc62605824c837decd19a0a76b891f-435-0-knn879408-3-3559888050-1795699968-e128-tHQHlaMUcm5djQLzl6Tt2oIfY5VYQdLrzd2wgj2GlBM/index.m3u8?ml=true
+#EXTINF:-1 tvg-name="Space TV", Space TV
+https://stream.space-tv.az/live/spacetv/index.m3u8
 
-#EXTINF:-1, KATV1 Stream 2
-https://stream2.katv1.platform24.tv/mbrjwt/d52a30b628cc62605824c837decd19a0a76b891f-436-0-knn879408-3-3559888050-1795700055-e128-SswrtQMhqQhkDjdnfGCcFIK2W3T933e5lT7v8HEqJ0I/index.m3u8?ml=true
+
+#EXTINF:-1 tvg-name="Dunya TV", Dünya TV
+https://stream.dunyatv.az/live/dunyatv/index.m3u8
+
+
+#EXTINF:-1 tvg-name="ITV", İctimai TV
+https://stream.itv.az/live/itv/index.m3u8
+
+
+#EXTINF:-1 tvg-name="ATV Azerbaijan", ATV
+https://stream.atv.az/live/atv/index.m3u8
+
+
+#EXTINF:-1 tvg-name="AzTV", AzTV
+https://stream.aztv.az/live/aztv/index.m3u8
+
+
+#EXTINF:-1 tvg-name="Xezer TV", Xəzər TV
+https://stream.xezer-tv.az/live/xezertv/index.m3u8
+
+
+#EXTINF:-1 tvg-name="ARB TV", ARB TV
+https://stream.arbtv.az/live/arb/index.m3u8
+
+
+#EXTINF:-1 tvg-name="Kanal S", Kanal S (Kanal S TV)
+https://stream.kanals.az/live/kanals/index.m3u8
+
+
+#EXTINF:-1 tvg-name="ARB 24", ARB 24
+https://stream.arbtv.az/live/arb24/index.m3u8
+
+
+#EXTINF:-1 tvg-name="Baku TV", Baku TV
+https://stream.baku.tv/live/bakutv/index.m3u8
+
+
+#EXTINF:-1 tvg-name="Real TV", Real TV
+https://stream.realtv.az/live/realtv/index.m3u8
+
+
+#EXTINF:-1 tvg-name="Medeniyyet TV", Mədəniyyət TV
+https://stream.aztv.az/live/medeniyyet/index.m3u8
+
+
+#EXTINF:-1 tvg-name="Idman TV", İdman TV
+https://stream.aztv.az/live/idman/index.m3u8
+
+
+#EXTINF:-1 tvg-name="CBC Sport", CBC Sport
+https://stream.cbcsport.az/live/cbcsport/index.m3u8
+
+
+#EXTINF:-1 tvg-name="MTV Azerbaijan", MTV Azerbaijan
+https://stream.mtv.az/live/mtv/index.m3u8
+
