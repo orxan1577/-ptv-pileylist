@@ -1,4 +1,87 @@
-#EXTM3U
-#EXTINF:-1 tvg-name="azadazerbaycan",azadazərbaycan
-https://atv.az/live/m3u8
 
+#EXTM3U
+
+#EXTINF:-1 group-title="Azərbaycan",ATV
+https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan",Space TV
+#EXTVLCOPT:http-referrer=https://tvstream.az/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://az.tvstream.az/hls/stream8/stream.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan",AzTV
+#EXTVLCOPT:http-referrer=https://tvstream.az/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://az.tvstream.az/hls/stream9/index.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan",APA TV
+http://stream.apa.tv/apastream/index.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan",ARB 24
+#EXTVLCOPT:http-referrer=https://tvstream.az/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://az.tvstream.az/hls/stream5/stream.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan",ARB 24 Alternativ
+https://operativmm.az/tvs/arb24/stream/index.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan",Baku TV
+https://rtmp.baku.tv/hls/bakutv.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan",Baku TV HD
+https://rtmp.baku.tv/hls/bakutv_1080p.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan",İctimai TV
+https://live.itv.az/itv.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan",Kanal S
+https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan",Xəzər TV
+https://xezer.tvstream.az/hls/stream/main_stream.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan",Xəzər TV HD
+https://xezer.tvstream.az/hls/stream/index.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan",EL TV
+https://live.eltv.az/live/eltv/playlist.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan",FTV
+https://stream.ftv.az/live/ftv.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan",GunAZ TV
+https://tv.gunaz.tv/hls/live.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan",Real TV
+http://185.118.50.218/realtv/video.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan",CBC Sport
+https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan",AnewZ TV
+https://edge-rs-01.maksnet.tv/cubesanewz-secure/smil:cubesanewz-secure.smil/playlist.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan",Mədəniyyət TV
+http://185.32.44.154/medeniyyet/index.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan",Konul TV
+http://cdn-konultvazerbaijan.yayin.com.tr/konultvazerbaijan/konultvazerbaijan/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan",Şirvan TV
+https://a8.radyotelekom.com.tr/p/3326/hybrid/play.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan",Show Plus TV
+https://rtmp.showplus.tv/hls/myshow.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan",TV 1
+https://telecast.srthub.net/hls/20850e6a-19a8-df31-6690-7e8af2cdf531/streams/v3/play.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan",Son Ümid TV
+https://cdn-sonumidtv.yayin.com.tr/sonumidtv/sonumidtv/chunklist.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan",Balacan TV
+https://v2.catcast.tv/content/50634/seg-25745099-v1-a1/index.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan",Azad TV
+https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
+EOF
